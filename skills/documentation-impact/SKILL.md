@@ -5,7 +5,7 @@ description: Assess and maintain project documentation after a specific change. 
 
 # Documentation impact
 
-Follow the user's scope and repository instructions. Preserve existing changes and read the documentation map, relevant current sources, applicable decisions and initiative plans, then inspect the change, connected implementation, schema, tests and configuration as needed.
+Follow the user's scope and repository instructions. Prefer English for documentation; another language may be used where needed for proper nouns or specific local terms. Preserve existing changes and read the documentation map, relevant current sources, applicable decisions and initiative plans, then inspect the change, connected implementation, schema, tests and configuration as needed.
 
 In projects using the base structure, start at `docs/index.md`. Product behavior belongs in `docs/product.md`; technical structure and boundaries belong in `docs/architecture.md`, with module detail in linked sources (by default `docs/modules/<module>.md`). The root `AGENTS.md` or existing `CLAUDE.md` points agents to the index and maintenance workflow. Keep existing instruction files consistent when their pointers change; creating both is not required. Use existing sources if the project has not adopted this structure: a focused assessment does not authorize setup, file renames or a migration. Report structural gaps separately.
 

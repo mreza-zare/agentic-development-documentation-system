@@ -18,7 +18,7 @@ These existing sources provide component detail. Separate module files would dup
 
 ## Execution and information flow
 
-A user loads a skill or pastes the prompt into an agent working in a target project. The agent follows target-project instructions, permissions and language, then inspects relevant documents and implementation evidence. Setup selects a profile and establishes the base structure; focused maintenance assesses only the requested change and affected sources. Both workflows verify links and substantive claims and report unresolved uncertainty.
+A user loads a skill or pastes the prompt into an agent working in a target project. The agent follows target-project instructions and permissions, prefers English for documentation (using another language where needed for proper nouns or specific local terms), and inspects relevant documents and implementation evidence. Setup selects a profile and establishes the base structure; focused maintenance assesses only the requested change and affected sources. Both workflows verify links and substantive claims and report unresolved uncertainty.
 
 The setup skill reads its packaged reference guides for profile selection, migration or ambiguous work. The standalone prompt includes core practices directly because those guides may be unavailable to its consumer. This duplication supports independent delivery, so changes to shared rules require a parity review across the artifacts.
 

@@ -11,7 +11,7 @@ Build a small, navigable knowledge base that reflects the project, and maintain 
 
 - Inspect the relevant agent instructions, existing documentation, project structure, code, configuration, and tests. Read selectively; do not load the whole repository by default.
 - Identify existing sources of truth, their audience, and any gaps or contradictions. Distinguish implemented behavior, intended behavior, and plans. Do not infer a product decision or claim an unverified fact. Investigate disagreements and report unresolved ones; ask the user when resolving one requires a decision.
-- Preserve useful content and local changes. During setup or an explicitly requested reorganization, normalize equivalent documents to the base paths below and repair references; do not discard content to fit the structure. Use the project's language and existing tools.
+- Preserve useful content and local changes. During setup or an explicitly requested reorganization, normalize equivalent documents to the base paths below and repair references; do not discard content to fit the structure. Prefer English for documentation; another language may be used where needed for proper nouns or specific local terms. Follow existing project tools.
 
 ## Practical guidance
 

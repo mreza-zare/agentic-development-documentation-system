@@ -9,7 +9,7 @@ If I requested only an assessment or maintenance, use the existing map and sourc
 
 First inspect the relevant agent instructions, existing documentation, structure, code, configuration, and tests. Read selectively. Identify existing sources of truth, gaps, and conflicts. Distinguish implemented behavior from intended behavior and plans. Investigate discrepancies; report unresolved ones and ask me when a product or architectural decision is needed. Do not invent facts or decisions.
 
-Preserve useful content and existing local changes. Use the project's language. During setup or an explicitly requested reorganization, establish these base files for every profile:
+Preserve useful content and existing local changes. Prefer English for documentation; another language may be used where needed for proper nouns or specific local terms. During setup or an explicitly requested reorganization, establish these base files for every profile:
 
 - Root AGENTS.md, or existing CLAUDE.md: state that documentation exists, point to docs/index.md and give the maintenance workflow. Preserve existing instructions; both files are not required. If both exist, keep documentation pointers consistent.
 - docs/index.md: index all project documentation, including sources outside docs/, with real links, short descriptions, audiences, reading triggers and current/planned/historical status.
